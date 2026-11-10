@@ -9,6 +9,13 @@ const projects = [
     technologies: ["JavaScript", "CSS"],
     link: "https://github.com/sqsaay/StudyOddParents",
   },
+  {
+    title: "Chamber of Commerce Application",
+    description:
+      "A project I built to practice JavaScript and CSS. Take a look at the source on GitHub.",
+    technologies: ["JavaScript", "CSS"],
+    link: "https://github.com/sqsaay/wdd231/tree/main/chamber",
+  },
 ];
 
 export default function Home() {
